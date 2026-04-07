@@ -121,7 +121,7 @@
     <!-- Preventivo WhatsApp -->
     <section id="prenota" class="py-20 px-6 bg-yellow-400 text-center">
         <div class="max-w-4xl mx-auto bg-slate-950 p-12 md:p-24 rounded-[4rem] shadow-2xl">
-            <h2 class="text-4xl md:text-7xl font-black text-white uppercase italic mb-6">PREVENTIVO <br>IMMEDIATO.</h2>
+            <h2 class="text-4xl md:text-7xl font-black text-white uppercase italic mb-6">PREVENTIVO <br>.</h2>
             <p class="text-slate-400 text-lg mb-10">Manda una foto del libretto su WhatsApp.</p>
             <a href="https://wa.me/393472274399" target="_blank" class="bg-yellow-400 text-slate-950 px-10 py-6 rounded-3xl font-black text-xl uppercase inline-flex items-center hover:scale-105 transition-transform">
                 <i class="fab fa-whatsapp mr-4 text-3xl"></i> SCRIVI ORA
@@ -137,7 +137,7 @@
                 <div class="space-y-8">
                     <div class="flex items-start space-x-6"><i class="fas fa-map-marker-alt text-yellow-400 text-2xl"></i><p class="text-lg font-black italic">Ponzone 331, Valdilana (BI)</p></div>
                     <div class="flex items-start space-x-6"><i class="fas fa-phone-alt text-yellow-400 text-2xl"></i><p class="text-lg font-black italic">015 777135</p></div>
-                    <div class="flex items-start space-x-6"><i class="fas fa-clock text-yellow-400 text-2xl"></i><p class="text-sm font-bold text-slate-400 uppercase">LUN-VEN: 08:30-12:30 | 14:00-19:00<br>SABATO: 08:30-12:30</p></div>
+                    <div class="flex items-start space-x-6"><i class="fas fa-clock text-yellow-400 text-2xl"></i><p class="text-sm font-bold text-slate-400 uppercase">LUN-VEN: 08:30-12:30 | 14:00-18:00<br>SABATO: 08:30-12:30</p></div>
                 </div>
             </div>
             <div class="h-96 rounded-[3.5rem] overflow-hidden grayscale border border-white/10">
